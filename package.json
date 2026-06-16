@@ -1,0 +1,15 @@
+{
+  "name": "fastgpt-api-key-auth-mock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock service for FastGPT API Key enterprise authentication APIs.",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:mock": "FASTGPT_API_KEY=mock-fastgpt-api-key-1234567890123456 node src/server.js",
+    "start:mock:fail": "FASTGPT_API_KEY=mock-fastgpt-api-key-1234567890123456 AUTH_SUCCESS_ENABLED=false node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
